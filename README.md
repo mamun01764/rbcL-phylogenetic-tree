@@ -4,6 +4,6 @@
 
 **Method:** NCBI data, MAFFT alignment, identity distance, Neighbor-Joining tree (Biopython). Marchantia was used as the outgroup.
 
-**Result:** Wheat, rice and maize (grasses) grouped together. Tobacco and Arabidopsis formed another group.
+**Result:** Grasses (wheat, rice, maize) and dicots (tobacco, Arabidopsis) each formed a group with 100% bootstrap support (500 replicates). The wheat-rice pairing had lower support (69.6%).
 
-**Limitation:** Only one gene was used and no bootstrap test was done.
+**Limitation:** Only one gene (rbcL) and six species were used.
